@@ -5,14 +5,15 @@
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
-    "preview": "srvx -s ../client dist/ssr/index.js",
-    "cf-dev": "vite dev -c vite.config.cf.ts",
-    "cf-build": "vite build -c vite.config.cf.ts",
-    "cf-preview": "wrangler dev"
+    "preview": "srvx -s ../client dist/ssr/index.js"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.8.0",
     "@hiogawa/vite-plugin-fullstack": "latest",
-    "srvx": "^0.8.7"
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "srvx": "^0.8.7",
+    "vite": "^7.1.5"
   }
 }
